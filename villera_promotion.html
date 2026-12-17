@@ -141,8 +141,8 @@ footer a{color:#C9D2DC}
 
  <h3>Le contrat de réservation</h3>
  <ul class="p">
-  <li><b>Dépôt de garantie</b> : 5 % du prix (logement et annexes), puisque l’acte de vente est signé moins d’un an après la réservation. Il est versé sur un compte séquestre chez le notaire et vient en déduction du prix le jour de l’acte.</li>
-  <li><b>Délai de rétractation</b> : vous pouvez renoncer sans motif pendant <b>10 jours</b> à compter du lendemain de la réception du contrat signé. Votre dépôt vous est alors intégralement restitué.</li>
+  <li><b>Dépôt de garantie</b> : <span data-p="vefa_depot_garantie_1an_pct" data-f="pct">5 %</span> du prix (logement et annexes), puisque l’acte de vente est signé moins d’un an après la réservation. Il est versé sur un compte séquestre chez le notaire et vient en déduction du prix le jour de l’acte.</li>
+  <li><b>Délai de rétractation</b> : vous pouvez renoncer sans motif pendant <b><span data-p="immo_neuf_retractation_jours" data-f="jours">10 jours</span></b> à compter du lendemain de la réception du contrat signé. Votre dépôt vous est alors intégralement restitué.</li>
   <li><b>Délai d’obtention du prêt</b> : vous disposez de <b>60 jours</b> à compter de la signature du contrat de réservation pour obtenir votre financement (condition suspensive d’obtention de prêt).</li>
  </ul>
 
@@ -160,9 +160,9 @@ footer a{color:#C9D2DC}
  <p>Le prix est payé au fur et à mesure de l’avancement des travaux, selon l’échéancier légal. Les montants ci-dessous sont des <b>pourcentages cumulés</b> du prix total.</p>
  <table>
   <tr><th>Stade du chantier</th><th style="text-align:right">Total payé à ce stade</th></tr>
-  <tr><td>Achèvement des fondations</td><td class="p">35 %</td></tr>
-  <tr><td>Mise hors d’eau (toiture posée)</td><td class="p">70 %</td></tr>
-  <tr><td>Achèvement de l’immeuble</td><td class="p">95 %</td></tr>
+  <tr><td>Achèvement des fondations</td><td class="p"><span data-p="vefa_appel_fondations_pct" data-f="pct">35 %</span></td></tr>
+  <tr><td>Mise hors d’eau (toiture posée)</td><td class="p"><span data-p="vefa_appel_hors_eau_pct" data-f="pct">70 %</span></td></tr>
+  <tr><td>Achèvement de l’immeuble</td><td class="p"><span data-p="vefa_appel_achevement_pct" data-f="pct">95 %</span></td></tr>
   <tr><td>Remise des clés</td><td class="p">100 %</td></tr>
  </table>
  <p class="mention">Le jour de l’acte, vous payez la part correspondant au stade déjà atteint par le chantier, dépôt de garantie déduit.</p>
@@ -188,7 +188,7 @@ footer a{color:#C9D2DC}
  <p>Les visites de livraison ont lieu du <b>lundi 3 au vendredi 7 juillet 2028</b>, sur rendez-vous d’une heure, entre 9 h et 18 h. Réservez votre créneau auprès de notre espace de vente au 03 20 98 14 70.</p>
  <h3>Questions fréquentes</h3>
  <details><summary>Qui règle les appels de fonds si j’ai un prêt ?</summary><div>Votre banque. Transmettez-lui l’appel de fonds et l’attestation de l’architecte que nous vous adressons, avec votre demande de déblocage signée. La banque verse directement les fonds à Villéra Promotion. Si vous avez un apport, il est utilisé en premier, le jour de l’acte.</div></details>
- <details><summary>Que se passe-t-il si je constate des défauts à la livraison ?</summary><div>Vous les notez comme réserves sur le procès-verbal de livraison. Dans ce cas, vous pouvez consigner le solde du prix (les 5 % restants) auprès d’un dépositaire choisi d’un commun accord, jusqu’à la levée des réserves. Il est alors versé une fois les travaux de reprise réalisés.</div></details>
+ <details><summary>Que se passe-t-il si je constate des défauts à la livraison ?</summary><div>Vous les notez comme réserves sur le procès-verbal de livraison. Dans ce cas, vous pouvez consigner le solde du prix (les <span data-p="vefa_solde_pct" data-f="pct">5 %</span> restants) auprès d’un dépositaire choisi d’un commun accord, jusqu’à la levée des réserves. Il est alors versé une fois les travaux de reprise réalisés.</div></details>
  <details><summary>Puis-je visiter le chantier ?</summary><div>Pour des raisons de sécurité, le chantier n’est pas ouvert au public. Une visite des acquéreurs est organisée après la mise hors d’eau.</div></details>
  <details><summary>Quand recevrai-je mes appels de fonds ?</summary><div>La semaine qui suit l’attestation de l’architecte. Ils sont payables sous 15 jours.</div></details>
 </section>
@@ -219,6 +219,15 @@ footer a{color:#C9D2DC}
   setTimeout(function(){window.scrollTo(0,0);},0);}
  window.addEventListener('hashchange',v);v();
 })();
+</script>
+<script>
+/* Valeurs réglementaires lues dans les paramètres du LMS TMK (valeurs de secours affichées si la lecture échoue). */
+(function(){var K="sb_publishable_xUfZHSOHf4TnBRRyzU_qJA_TcXIMSKX",
+U="https://ibkvyjlglwufxvzxnysa.supabase.co/rest/v1/parametres_parcours?select=cle,valeur&cle=in.(vefa_depot_garantie_1an_pct,immo_neuf_retractation_jours,vefa_appel_fondations_pct,vefa_appel_hors_eau_pct,vefa_appel_achevement_pct)";
+fetch(U,{headers:{apikey:K}}).then(function(r){return r.json();}).then(function(L){var P={};L.forEach(function(x){P[x.cle]=Number(x.valeur);});
+ if(P.vefa_appel_achevement_pct)P.vefa_solde_pct=1-P.vefa_appel_achevement_pct;
+ document.querySelectorAll("[data-p]").forEach(function(e){var v=P[e.getAttribute("data-p")];if(v===undefined||isNaN(v))return;
+  e.textContent=e.getAttribute("data-f")==="pct"?(Math.round(v*1000)/10).toLocaleString("fr-FR")+" %":v+" jours";});}).catch(function(){});})();
 </script>
 </body>
 </html>
