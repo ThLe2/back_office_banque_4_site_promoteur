@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Le Clos des Tilleuls · Villéra Promotion</title>
+<style>
+:root{--n:#1E2A3A;--nf:#121B27;--t:#C2643C;--tc:#F7E7DE;--s:#EEF1F4;--g:#2B2F33;--m:#69727C;--b:#FAFAF8;--l:#DDE2E7;--v:#2F7D5B}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Arial,Helvetica,sans-serif;color:var(--g);background:var(--b);line-height:1.6;font-size:16px}
+a{color:var(--t)}
+.top{background:var(--nf);color:#C9D2DC;font-size:13px;padding:6px 20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+header{background:#fff;border-bottom:1px solid var(--l);position:sticky;top:0;z-index:5}
+.nav{max-width:1140px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:12px 20px;gap:14px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--n)}
+.logo .m{width:42px;height:42px;background:var(--n);color:#fff;display:flex;align-items:center;justify-content:center;font:700 20px Georgia,serif;border-radius:6px;border-bottom:4px solid var(--t)}
+.logo b{display:block;font:700 18px Georgia,serif;letter-spacing:.5px}
+.logo small{font-size:11px;color:var(--m);letter-spacing:2px;text-transform:uppercase}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--g);padding:8px 12px;border-radius:6px;display:block;font-size:15px}
+nav a:hover{background:var(--s)}
+nav a.actif{background:var(--n);color:#fff}
+main{max-width:1140px;margin:0 auto;padding:0 20px 40px}
+section.page{display:none}section.page.vue{display:block}
+.hero{background:linear-gradient(120deg,rgba(18,27,39,.92),rgba(30,42,58,.78)),repeating-linear-gradient(90deg,#2a3a4f 0 40px,#24344a 40px 80px);color:#fff;border-radius:0 0 14px 14px;padding:54px 36px;margin:0 -20px 26px}
+.hero .sur{color:#F0B79A;font-size:13px;letter-spacing:3px;text-transform:uppercase}
+.hero h1{font:400 40px/1.15 Georgia,serif;margin:8px 0 12px}
+.hero p{max-width:640px;font-size:18px;opacity:.92;margin:0 0 22px}
+.btn{display:inline-block;font-weight:600;background:var(--t);color:#fff;text-decoration:none;padding:11px 20px;border-radius:6px}
+.btn.cl{background:transparent;border:1px solid rgba(255,255,255,.6);margin-left:8px}
+.chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:0 0 26px}
+.chiffres div{background:#fff;border:1px solid var(--l);border-radius:10px;padding:14px 16px}
+.chiffres b{display:block;font:700 22px Georgia,serif;color:var(--n)}
+.chiffres span{font-size:14px;color:var(--m)}
+h2{font:400 30px Georgia,serif;color:var(--n);margin:32px 0 6px}
+.chapo{color:var(--m);font-size:17px;margin:0 0 18px}
+h3{color:var(--n);font-size:19px;margin:24px 0 8px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--l);border-radius:10px;overflow:hidden;font-size:15px;margin:10px 0 6px}
+th{background:var(--n);color:#fff;text-align:left;padding:10px 12px;font-weight:600}
+td{padding:10px 12px;border-top:1px solid var(--l)}
+td.p{font-weight:700;color:var(--n);white-space:nowrap;text-align:right}
+.badge{display:inline-block;font-size:12px;font-weight:600;border-radius:20px;padding:2px 10px}
+.dispo{background:#E3F2EA;color:var(--v)}.reserve{background:#F3E1E1;color:#A33A3A}
+.mention{font-size:13px;color:var(--m);margin:4px 0 18px}
+.encadre{background:var(--s);border-radius:12px;padding:18px 20px;margin:16px 0}
+.encadre.t{background:var(--tc)}
+.encadre h3{margin-top:0}
+ul.p{padding-left:20px}ul.p li{margin:5px 0}
+.etapes{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin:14px 0}
+.etape{background:#fff;border:1px solid var(--l);border-radius:12px;padding:18px;border-top:4px solid var(--t)}
+.etape .n{font:700 13px "Segoe UI";color:var(--t);letter-spacing:2px;text-transform:uppercase}
+.etape h3{margin:6px 0}
+.etape p{margin:0;font-size:15px}
+.frise{position:relative;margin:20px 0 10px;padding-left:28px;border-left:3px solid var(--l)}
+.jalon{position:relative;margin:0 0 18px;background:#fff;border:1px solid var(--l);border-radius:10px;padding:12px 16px}
+.jalon:before{content:"";position:absolute;left:-37px;top:16px;width:14px;height:14px;border-radius:50%;background:var(--t);border:3px solid var(--b)}
+.jalon .d{font-weight:700;color:var(--n)}
+.jalon p{margin:4px 0 0;font-size:15px}
+details{background:#fff;border:1px solid var(--l);border-radius:10px;margin:10px 0}
+details summary{cursor:pointer;padding:13px 16px;font-weight:600;color:var(--n)}
+details div{padding:0 16px 12px;font-size:15px}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+footer{background:var(--nf);color:#C9D2DC;font-size:14px;margin-top:30px}
+footer .in{max-width:1140px;margin:0 auto;padding:24px 20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+footer b{color:#fff;display:block;margin-bottom:6px}
+footer a{color:#C9D2DC}
+.fictif{background:#0B121B;color:#97A3B0;text-align:center;font-size:12px;padding:10px 16px;line-height:1.5}
+@media(max-width:700px){.hero{padding:34px 22px}.hero h1{font-size:28px}.btn.cl{margin:10px 0 0}}
+</style>
+</head>
+<body>
+<div class="top"><span>Espace de vente : 6 allée des Tilleuls, 59650 Villeneuve-d’Ascq</span><span>03 20 98 14 70 · du mercredi au samedi</span></div>
+<header><div class="nav">
+ <a class="logo" href="#accueil"><span class="m">V</span><span><b>Villéra Promotion</b><small>Le Clos des Tilleuls</small></span></a>
+ <nav><ul>
+  <li><a href="#accueil">Le programme</a></li>
+  <li><a href="#logements">Les logements</a></li>
+  <li><a href="#acheter">Acheter sur plan</a></li>
+  <li><a href="#chantier">Le chantier</a></li>
+  <li><a href="#acquereurs">Espace acquéreurs</a></li>
+  <li><a href="#contact">Contact</a></li>
+ </ul></nav>
+</div></header>
+
+<main>
+
+<section class="page" id="p-accueil">
+ <div class="hero">
+  <div class="sur">Villeneuve-d’Ascq · Programme neuf</div>
+  <h1>Le Clos des Tilleuls</h1>
+  <p>32 appartements du T2 au T4, au calme d’une allée arborée, à dix minutes à pied du métro. Une résidence conforme à la réglementation environnementale RE 2020, avec balcons, terrasses et parkings en sous-sol.</p>
+  <a class="btn" href="#logements">Voir les logements</a><a class="btn cl" href="#acheter">Acheter sur plan</a>
+ </div>
+ <div class="chiffres">
+  <div><b>32</b><span>appartements en 2 bâtiments</span></div>
+  <div><b>T2 → T4</b><span>de 42 à 84 m²</span></div>
+  <div><b>Juillet 2028</b><span>livraison prévue</span></div>
+  <div><b>2 à 3 %</b><span>frais de notaire réduits dans le neuf</span></div>
+ </div>
+ <h2>Une adresse pensée pour vivre</h2>
+ <p class="chapo">Le Clos des Tilleuls s’installe sur une parcelle plantée de tilleuls centenaires, conservés au cœur de la résidence. Les deux bâtiments, A et B, s’organisent autour d’un jardin commun.</p>
+ <div class="etapes">
+  <div class="etape"><div class="n">Confort</div><h3>Des logements lumineux</h3><p>Double ou triple orientation pour la plupart des lots, menuiseries isolantes, chauffage collectif à faible consommation.</p></div>
+  <div class="etape"><div class="n">Extérieurs</div><h3>Un espace dehors pour chacun</h3><p>Balcon, terrasse ou jardin privatif selon les lots, et un jardin partagé au pied des bâtiments.</p></div>
+  <div class="etape"><div class="n">Accès</div><h3>Tout à proximité</h3><p>Métro, écoles, commerces et campus universitaire à moins de quinze minutes à pied.</p></div>
+ </div>
+</section>
+
+<section class="page" id="p-logements">
+ <h2>Les logements</h2>
+ <p class="chapo">Prix au 1er janvier 2027, TVA à 20 % incluse, hors frais de notaire. Les disponibilités sont mises à jour chaque semaine.</p>
+ <table>
+  <tr><th>Lot</th><th>Type</th><th>Surface</th><th>Étage</th><th>Extérieur</th><th style="text-align:right">Prix</th><th>Disponibilité</th></tr>
+  <tr><td>A05</td><td>T2</td><td>42 m²</td><td>Rez-de-chaussée</td><td>Jardin 35 m²</td><td class="p">189 000 €</td><td><span class="badge reserve">Réservé</span></td></tr>
+  <tr><td>A12</td><td>T2</td><td>44 m²</td><td>1er</td><td>Balcon 6 m²</td><td class="p">195 000 €</td><td><span class="badge dispo">Disponible</span></td></tr>
+  <tr><td>A23</td><td>T3</td><td>63 m²</td><td>2e</td><td>Balcon 8 m²</td><td class="p">259 000 €</td><td><span class="badge dispo">Disponible</span></td></tr>
+  <tr><td>B14</td><td>T3</td><td>65 m²</td><td>1er</td><td>Balcon 9 m²</td><td class="p">262 000 €</td><td><span class="badge reserve">Réservé</span></td></tr>
+  <tr><td>B21</td><td>T3</td><td>66 m²</td><td>2e</td><td>Balcon 10 m²</td><td class="p">268 000 €</td><td><span class="badge reserve">Réservé</span></td></tr>
+  <tr><td>B31</td><td>T4</td><td>84 m²</td><td>3e</td><td>Terrasse 22 m²</td><td class="p">339 000 €</td><td><span class="badge dispo">Disponible</span></td></tr>
+ </table>
+ <h3>Annexes</h3>
+ <table>
+  <tr><th>Annexe</th><th style="text-align:right">Prix</th></tr>
+  <tr><td>Place de parking en sous-sol</td><td class="p">12 000 €</td></tr>
+  <tr><td>Cave</td><td class="p">4 000 €</td></tr>
+ </table>
+ <p class="mention">Les annexes ne s’achètent qu’avec un logement. Leur prix s’ajoute à celui du logement dans le contrat de réservation et dans l’acte de vente.</p>
+</section>
+
+<section class="page" id="p-acheter">
+ <h2>Acheter sur plan, étape par étape</h2>
+ <p class="chapo">Le Clos des Tilleuls est vendu en l’état futur d’achèvement (VEFA) : vous devenez propriétaire au fur et à mesure de la construction, et vous payez au rythme du chantier.</p>
+ <div class="etapes">
+  <div class="etape"><div class="n">Étape 1</div><h3>Le contrat de réservation</h3><p>Il réserve votre lot et fixe le prix. Vous versez un dépôt de garantie sur un compte bloqué chez le notaire.</p></div>
+  <div class="etape"><div class="n">Étape 2</div><h3>Le financement</h3><p>Vous disposez d’un délai pour obtenir votre prêt. Sans prêt dans ce délai, la réservation est annulée et votre dépôt vous est rendu.</p></div>
+  <div class="etape"><div class="n">Étape 3</div><h3>L’acte de vente</h3><p>Vous signez l’acte authentique chez le notaire du programme, lors de l’une des séances de signature.</p></div>
+  <div class="etape"><div class="n">Étape 4</div><h3>Les appels de fonds</h3><p>À chaque stade du chantier, nous vous adressons un appel de fonds, accompagné de l’attestation de l’architecte.</p></div>
+  <div class="etape"><div class="n">Étape 5</div><h3>La remise des clés</h3><p>Visite de livraison, réserves éventuelles, remise des clés et paiement du solde.</p></div>
+ </div>
+
+ <h3>Le contrat de réservation</h3>
+ <ul class="p">
+  <li><b>Dépôt de garantie</b> : 5 % du prix (logement et annexes), puisque l’acte de vente est signé moins d’un an après la réservation. Il est versé sur un compte séquestre chez le notaire et vient en déduction du prix le jour de l’acte.</li>
+  <li><b>Délai de rétractation</b> : vous pouvez renoncer sans motif pendant <b>10 jours</b> à compter du lendemain de la réception du contrat signé. Votre dépôt vous est alors intégralement restitué.</li>
+  <li><b>Délai d’obtention du prêt</b> : vous disposez de <b>60 jours</b> à compter de la signature du contrat de réservation pour obtenir votre financement (condition suspensive d’obtention de prêt).</li>
+ </ul>
+
+ <h3>Les séances de signature chez le notaire</h3>
+ <p>Les actes de vente du programme sont signés à l’Office notarial Mercier &amp; Lefort, à Lille, lors des séances suivantes :</p>
+ <table>
+  <tr><th>Séance</th><th>Horaires</th></tr>
+  <tr><td>Jeudi 25 mars 2027</td><td>9 h à 12 h et 14 h à 17 h</td></tr>
+  <tr><td>Jeudi 8 avril 2027</td><td>9 h à 12 h et 14 h à 17 h</td></tr>
+  <tr><td>Mardi 20 avril 2027</td><td>9 h à 12 h et 14 h à 17 h</td></tr>
+ </table>
+ <p class="mention">Pour signer, le notaire doit avoir reçu de votre banque l’offre de prêt acceptée et les fonds nécessaires.</p>
+
+ <h3>Comment se passe le paiement ?</h3>
+ <p>Le prix est payé au fur et à mesure de l’avancement des travaux, selon l’échéancier légal. Les montants ci-dessous sont des <b>pourcentages cumulés</b> du prix total.</p>
+ <table>
+  <tr><th>Stade du chantier</th><th style="text-align:right">Total payé à ce stade</th></tr>
+  <tr><td>Achèvement des fondations</td><td class="p">35 %</td></tr>
+  <tr><td>Mise hors d’eau (toiture posée)</td><td class="p">70 %</td></tr>
+  <tr><td>Achèvement de l’immeuble</td><td class="p">95 %</td></tr>
+  <tr><td>Remise des clés</td><td class="p">100 %</td></tr>
+ </table>
+ <p class="mention">Le jour de l’acte, vous payez la part correspondant au stade déjà atteint par le chantier, dépôt de garantie déduit.</p>
+ <div class="encadre t"><h3>Les frais de notaire</h3><p style="margin:0">Dans le neuf, les frais de notaire sont réduits : comptez environ 2 à 3 % du prix. Ils sont réglés le jour de la signature de l’acte.</p></div>
+</section>
+
+<section class="page" id="p-chantier">
+ <h2>Le chantier</h2>
+ <p class="chapo">Chaque stade est constaté par une attestation de l’architecte, jointe à l’appel de fonds correspondant.</p>
+ <div class="frise">
+  <div class="jalon"><span class="d">1er février 2027 — Démarrage des travaux</span><p>Terrassement et installation du chantier.</p></div>
+  <div class="jalon"><span class="d">26 mars 2027 — Fondations achevées</span><p>Attestation de l’architecte établie le 26 mars 2027.</p></div>
+  <div class="jalon"><span class="d">2 novembre 2027 — Mise hors d’eau</span><p>Charpente et couverture posées sur les bâtiments A et B. Attestation de l’architecte établie le 2 novembre 2027. Les appels de fonds partent la semaine suivante.</p></div>
+  <div class="jalon"><span class="d">14 juin 2028 — Achèvement de l’immeuble</span><p>Fin des travaux constatée par l’architecte le 14 juin 2028. Les appels de fonds partent le surlendemain.</p></div>
+  <div class="jalon"><span class="d">Juillet 2028 — Livraison</span><p>Visites de livraison et remise des clés du lundi 3 au vendredi 7 juillet 2028.</p></div>
+ </div>
+</section>
+
+<section class="page" id="p-acquereurs">
+ <h2>Espace acquéreurs</h2>
+ <p class="chapo">Vous avez acheté au Clos des Tilleuls ? Retrouvez ici les réponses à vos questions.</p>
+ <h3>La remise des clés</h3>
+ <p>Les visites de livraison ont lieu du <b>lundi 3 au vendredi 7 juillet 2028</b>, sur rendez-vous d’une heure, entre 9 h et 18 h. Réservez votre créneau auprès de notre espace de vente au 03 20 98 14 70.</p>
+ <h3>Questions fréquentes</h3>
+ <details><summary>Qui règle les appels de fonds si j’ai un prêt ?</summary><div>Votre banque. Transmettez-lui l’appel de fonds et l’attestation de l’architecte que nous vous adressons, avec votre demande de déblocage signée. La banque verse directement les fonds à Villéra Promotion. Si vous avez un apport, il est utilisé en premier, le jour de l’acte.</div></details>
+ <details><summary>Que se passe-t-il si je constate des défauts à la livraison ?</summary><div>Vous les notez comme réserves sur le procès-verbal de livraison. Dans ce cas, vous pouvez consigner le solde du prix (les 5 % restants) auprès d’un dépositaire choisi d’un commun accord, jusqu’à la levée des réserves. Il est alors versé une fois les travaux de reprise réalisés.</div></details>
+ <details><summary>Puis-je visiter le chantier ?</summary><div>Pour des raisons de sécurité, le chantier n’est pas ouvert au public. Une visite des acquéreurs est organisée après la mise hors d’eau.</div></details>
+ <details><summary>Quand recevrai-je mes appels de fonds ?</summary><div>La semaine qui suit l’attestation de l’architecte. Ils sont payables sous 15 jours.</div></details>
+</section>
+
+<section class="page" id="p-contact">
+ <h2>Contact</h2>
+ <div class="contact">
+  <div class="encadre" style="margin:0"><h3>Espace de vente</h3><p style="margin:0">6 allée des Tilleuls<br>59650 Villeneuve-d’Ascq<br><br>Tél. : 03 20 98 14 70<br>Ouvert du mercredi au samedi, de 10 h à 12 h 30 et de 14 h à 18 h.</p></div>
+  <div class="encadre t" style="margin:0"><h3>Notaire du programme</h3><p style="margin:0">Office notarial Mercier &amp; Lefort<br>Lille<br><br>Les actes de vente sont signés lors des séances indiquées dans la rubrique « Acheter sur plan ».</p></div>
+ </div>
+</section>
+
+</main>
+<footer>
+ <div class="in">
+  <div><b>Villéra Promotion</b>Promoteur du programme Le Clos des Tilleuls.</div>
+  <div><b>Le programme</b><a href="#logements">Les logements</a> · <a href="#acheter">Acheter sur plan</a> · <a href="#chantier">Le chantier</a></div>
+  <div><b>Acquéreurs</b><a href="#acquereurs">Espace acquéreurs</a> · <a href="#contact">Contact</a></div>
+ </div>
+ <div class="fictif">Site fictif conçu pour un exercice de formation : le promoteur, le programme, les personnes et les prix présentés sont imaginaires.<br>TMK Performances - N° Siret : 49841924100027 - Code NAF : 8559A</div>
+</footer>
+<script>
+(function(){
+ var P=['accueil','logements','acheter','chantier','acquereurs','contact'];
+ function v(){var h=(location.hash||'#accueil').slice(1);if(P.indexOf(h)<0)h='accueil';
+  P.forEach(function(p){document.getElementById('p-'+p).classList.toggle('vue',p===h);});
+  document.querySelectorAll('nav a').forEach(function(a){a.classList.toggle('actif',a.getAttribute('href')==='#'+h);});
+  setTimeout(function(){window.scrollTo(0,0);},0);}
+ window.addEventListener('hashchange',v);v();
+})();
+</script>
+</body>
+</html>
